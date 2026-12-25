@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 190" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <rect x=".75" y=".75" width="1198.5" height="188.5" rx="20" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.5"/>
+  <g fill="#E6EAF0">
+    <rect x="240" y="40" width="1" height="110"/>
+    <rect x="480" y="40" width="1" height="110"/>
+    <rect x="720" y="40" width="1" height="110"/>
+    <rect x="960" y="40" width="1" height="110"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="120" y="92" font-size="40" font-weight="700" fill="#18212F" letter-spacing="-1">18/18</text>
+    <text x="120" y="122" font-size="14" fill="#3E4A5C">correct fix chosen</text>
+    <text x="120" y="146" font-size="12" font-weight="600" letter-spacing="1.2" fill="#8A93A1">AUTO-SRE</text>
+
+    <text x="360" y="92" font-size="40" font-weight="700" fill="#18212F" letter-spacing="-1">686</text>
+    <text x="360" y="122" font-size="14" fill="#3E4A5C">tests passing in CI</text>
+    <text x="360" y="146" font-size="12" font-weight="600" letter-spacing="1.2" fill="#8A93A1">CIVICPULSE</text>
+
+    <text x="600" y="92" font-size="40" font-weight="700" fill="#18212F" letter-spacing="-1">−12.5%</text>
+    <text x="600" y="122" font-size="14" fill="#3E4A5C">vs published baselines</text>
+    <text x="600" y="146" font-size="12" font-weight="600" letter-spacing="1.2" fill="#8A93A1">FX FORECAST</text>
+
+    <text x="840" y="92" font-size="40" font-weight="700" fill="#18212F" letter-spacing="-1">200+</text>
+    <text x="840" y="122" font-size="14" fill="#3E4A5C">people used it live</text>
+    <text x="840" y="146" font-size="12" font-weight="600" letter-spacing="1.2" fill="#8A93A1">DAEMON HOUR</text>
+
+    <text x="1080" y="92" font-size="40" font-weight="700" fill="#18212F" letter-spacing="-1">6/6</text>
+    <text x="1080" y="122" font-size="14" fill="#3E4A5C">unsafe actions blocked</text>
+    <text x="1080" y="146" font-size="12" font-weight="600" letter-spacing="1.2" fill="#8A93A1">AUTO-SRE</text>
+  </g>
+</svg>

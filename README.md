@@ -7,10 +7,8 @@ I build **agentic AI systems that prove what they did**, **pre-registered ML for
 
 ---
 
-### Portfolio Map
-
 <p align="center">
-  <img src="assets/portfolio-map.svg" alt="Sujay K portfolio map: Auto-SRE at the centre, with CivicPulse, FX Move Forecast, Daemon Hour and HERMES" width="100%" />
+  <img src="assets/at-a-glance.svg" alt="At a glance: 18/18 correct fixes (Auto-SRE), 686 tests passing (CivicPulse), −12.5% vs published baselines (FX Forecast), 200+ live users (Daemon Hour), 6/6 unsafe actions blocked (Auto-SRE)" width="100%" />
 </p>
 
 ---
