@@ -106,9 +106,11 @@ I build **agentic AI systems that prove what they did**, **pre-registered ML for
 
 ### Leadership
 
-**President**, Mobile App Development Club, NHCE (2026–27) · ran **Daemon Hour** for 200+ participants · **Git Out** hackathon · **Appsylum**  
-**President**, STEM Club, NHCE (first year) · co-host of **Quantum X** (national tech event, Game Design track) · runner-up, Tech Debate, Quantum X 2026  
-Presidential-level Scout, Bharat Scouts and Guides · CGPA **9.08 / 10**
+**President**, Mobile App Development Club, NHCE · *2026–27 AY* · ran **Daemon Hour** for 200+ participants  
+**Secretary**, Mobile App Development Club, NHCE · *2025–26 AY* · led **Git Out** (two-round hackathon) and **Appsylum** (app-ideation contest)  
+**Co-host**, **Quantum X** national tech event, Game Design track · *2025–26 AY*  
+**President**, STEM Club, NHCE · *2024–25 AY* · E-Wasted · Nexus · Builder's Asylum · Lost Satellite  
+Presidential-level Scout, Bharat Scouts and Guides
 
 ---
 
