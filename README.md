@@ -31,8 +31,8 @@ I build **agentic AI systems that prove what they did**, **pre-registered ML for
       <a href="https://sk101-art.github.io/tcp/">Live Console</a> · <a href="https://sk101-art.github.io/tcp/runs/">32-Run Scorecard</a> · <a href="https://github.com/sk101-art/tcp">Repo</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://civic-pulse-cyan-ten.vercel.app/claim-gap">
-        <img src="assets/civicpulse.jpg" alt="CivicPulse public Claim Gap ledger" width="100%" />
+      <a href="https://civic-pulse-cyan-ten.vercel.app">
+        <img src="assets/civicpulse.jpg" alt="CivicPulse citizen dashboard: reports, verifications and the Outer Ring Road pilot area" width="100%" />
       </a>
       <br />
       <strong>2. <a href="https://github.com/sk101-art/CivicPulse">CivicPulse</a></strong> · <em>Trust Systems</em>
