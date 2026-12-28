@@ -8,7 +8,7 @@ I build **agentic AI systems that prove what they did**, **pre-registered ML for
 ---
 
 <p align="center">
-  <img src="assets/at-a-glance.svg" alt="At a glance: 18/18 correct fixes (Auto-SRE), 686 tests passing (CivicPulse), −12.5% vs published baselines (FX Forecast), 200+ live users (Daemon Hour), 6/6 unsafe actions blocked (Auto-SRE)" width="100%" />
+  <img src="assets/at-a-glance.svg" alt="At a glance: 18/18 correct fixes (Auto-SRE), 686 tests passing (CivicPulse), −12.5% vs published baselines (FX Forecast), 200+ live users (Daemon Hour), 31 real repositories tested (HERMES)" width="100%" />
 </p>
 
 ---
@@ -31,17 +31,17 @@ I build **agentic AI systems that prove what they did**, **pre-registered ML for
       <a href="https://sk101-art.github.io/tcp/">Live Console</a> · <a href="https://sk101-art.github.io/tcp/runs/">32-Run Scorecard</a> · <a href="https://github.com/sk101-art/tcp">Repo</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://civic-pulse-cyan-ten.vercel.app">
-        <img src="assets/civicpulse.jpg" alt="CivicPulse citizen dashboard: reports, verifications and the Outer Ring Road pilot area" width="100%" />
+      <a href="https://github.com/sk101-art/hermes/tree/v1">
+        <img src="assets/hermes.jpg" alt="HERMES on real open-source projects: three are not safe to deploy, two tested fixes are ready" width="100%" />
       </a>
       <br />
-      <strong>2. <a href="https://github.com/sk101-art/CivicPulse">CivicPulse</a></strong> · <em>Trust Systems</em>
+      <strong>2. <a href="https://github.com/sk101-art/hermes/tree/v1">HERMES</a></strong> · <em>AI Agents &amp; Security</em>
       <br />
-      Bengaluru's road truth ledger: device-signed evidence (ECDSA P-256), <code>≤15 m</code> PostGIS dedup, AI fix-checks that <b>can't</b> change the record, and a public agency scorecard. <code>686/686</code> tests, <code>67</code> APIs.
+      Agents that fix vulnerable dependencies and <b>prove each fix</b> before you merge: test before and after, repair, then a Sceptic tries to prove it wrong. <code>31</code> real repos benchmarked, one update caught before it broke <code>104</code> tests, <code>1,279</code> automated tests.
       <br />
-      <code>Next.js · TypeScript · PostgreSQL/PostGIS · Prisma · WebCrypto · Gemini · Groq</code>
+      <code>Python · FastAPI · LangGraph · MCP · Gemini · Ollama · Telegram</code>
       <br />
-      <a href="https://civic-pulse-cyan-ten.vercel.app">Live App</a> · <a href="https://civic-pulse-cyan-ten.vercel.app/accountability">Public Scorecard</a> · <a href="https://github.com/sk101-art/CivicPulse">Repo</a>
+      <a href="https://github.com/sk101-art/hermes/tree/v1">Repo</a> · <a href="https://github.com/sk101-art/hermes/blob/v1/docs/BENCHMARK.md">Benchmark</a>
     </td>
   </tr>
   <tr>
@@ -74,17 +74,17 @@ I build **agentic AI systems that prove what they did**, **pre-registered ML for
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/sk101-art/hermes">
-        <img src="assets/hermes.jpg" alt="HERMES pipeline: ingest, clean, cluster, verify, assess" width="100%" />
+      <a href="https://civic-pulse-cyan-ten.vercel.app">
+        <img src="assets/civicpulse.jpg" alt="CivicPulse citizen dashboard: reports, verifications and the Outer Ring Road pilot area" width="100%" />
       </a>
       <br />
-      <strong>5. <a href="https://github.com/sk101-art/hermes">HERMES</a></strong> · <em>Retrieval &amp; Intelligence</em>
+      <strong>5. <a href="https://github.com/sk101-art/CivicPulse">CivicPulse</a></strong> · <em>Trust Systems</em>
       <br />
-      Local-first tech-intelligence engine: <code>9</code> source ecosystems → dedup → embedding clusters → claims with evidence, independence scoring and echo penalties → maturity assessment.
+      Bengaluru's road truth ledger: device-signed evidence (ECDSA P-256), <code>≤15 m</code> PostGIS dedup, AI fix-checks that <b>can't</b> change the record, and a public agency scorecard. <code>686/686</code> tests, <code>67</code> APIs.
       <br />
-      <code>Python · sentence-transformers · SQLite FTS5 · clustering</code>
+      <code>Next.js · TypeScript · PostgreSQL/PostGIS · Prisma · WebCrypto · Gemini · Groq</code>
       <br />
-      <a href="https://github.com/sk101-art/hermes">Repo</a>
+      <a href="https://civic-pulse-cyan-ten.vercel.app">Live App</a> · <a href="https://civic-pulse-cyan-ten.vercel.app/accountability">Public Scorecard</a> · <a href="https://github.com/sk101-art/CivicPulse">Repo</a>
     </td>
     <td width="50%" valign="top">
       <strong>How I build</strong>
