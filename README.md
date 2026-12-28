@@ -37,7 +37,7 @@ I build **agentic AI systems that prove what they did**, **pre-registered ML for
       <br />
       <strong>2. <a href="https://github.com/sk101-art/hermes/tree/v1">HERMES</a></strong> · <em>AI Agents &amp; Security</em>
       <br />
-      Agents that fix vulnerable dependencies and <b>prove each fix</b> before you merge: test before and after, repair, then a Sceptic tries to prove it wrong. <code>31</code> real repos benchmarked, one update caught before it broke <code>104</code> tests, <code>1,279</code> automated tests.
+      Agents that fix vulnerable dependencies and <b>prove each fix</b> before you merge: test before and after, repair, then a Sceptic tries to prove it wrong. <code>31</code> real repos benchmarked, one update caught before it broke <code>104</code> tests, <code>1,282</code> automated tests.
       <br />
       <code>Python · FastAPI · LangGraph · MCP · Gemini · Ollama · Telegram</code>
       <br />
