@@ -1,6 +1,6 @@
 ### Hi, I'm Sujay K
 
-**B.E. Computer Science @ New Horizon College of Engineering, Bengaluru** · President, Mobile App Development Club · Intern  
+**B.E. Computer Science @ New Horizon College of Engineering, Bengaluru** · President, Mobile App Development Club  
 I build **agentic AI systems that prove what they did**, **pre-registered ML forecasts**, and **real-time platforms used by real people**. Targeting **AI / ML engineering** roles.
 
 [Portfolio](https://sujayk.netlify.app) · [GitHub](https://github.com/sk101-art)
