@@ -31,17 +31,17 @@ I build **agentic AI systems that prove what they did**, **pre-registered ML for
       <a href="https://sk101-art.github.io/tcp/">Live Console</a> · <a href="https://sk101-art.github.io/tcp/runs/">32-Run Scorecard</a> · <a href="https://github.com/sk101-art/tcp">Repo</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/sk101-art/hermes/tree/v1">
+      <a href="https://sk101-art.github.io/hermes/">
         <img src="assets/hermes.jpg" alt="HERMES on real open-source projects: three are not safe to deploy, two tested fixes are ready" width="100%" />
       </a>
       <br />
-      <strong>2. <a href="https://github.com/sk101-art/hermes/tree/v1">HERMES</a></strong> · <em>AI Agents &amp; Security</em>
+      <strong>2. <a href="https://github.com/sk101-art/hermes">HERMES</a></strong> · <em>AI Agents &amp; Security</em>
       <br />
       Agents that fix vulnerable dependencies and <b>prove each fix</b> before you merge: test before and after, repair, then a Sceptic tries to prove it wrong. <code>31</code> real repos benchmarked, one update caught before it broke <code>104</code> tests, <code>1,288</code> automated tests.
       <br />
       <code>Python · FastAPI · LangGraph · MCP · Gemini · Ollama · Telegram</code>
       <br />
-      <a href="https://github.com/sk101-art/hermes/tree/v1">Repo</a> · <a href="https://github.com/sk101-art/hermes/blob/v1/docs/BENCHMARK.md">Benchmark</a>
+      <a href="https://sk101-art.github.io/hermes/">Live Demo</a> · <a href="https://github.com/sk101-art/hermes/blob/main/docs/BENCHMARK.md">Benchmark</a> · <a href="https://github.com/sk101-art/hermes">Repo</a>
     </td>
   </tr>
   <tr>
